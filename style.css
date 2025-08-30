@@ -1,0 +1,119 @@
+     @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+     
+     
+     * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+
+      body {
+          height: 100vh;
+          background-color: #111629;
+          font-family: 'outfit', sans-serif;
+
+      }
+
+      .author-info {
+          font-size: 14px;
+          text-align: center;
+          margin-top: 16px;
+          color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+          text-decoration: none;
+      }
+
+      main {
+          width: 400px;
+          margin: 60px auto;
+          color: #E3E8EF;
+
+      }
+
+      #quote-box {
+          min-height: 190px;
+          max-width: 420px;
+          background-image: url('resources/bg-image-random-quote.png');
+          background-size: contain;
+          background-position: bottom;
+          background-repeat: no-repeat;
+          background-color: #20293A;
+          border-radius: 15px;
+          padding: 30px;
+
+      }
+
+      .buttons {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-top: 20px;
+      }
+
+      button {
+          margin: 10px;
+          height: 40px;
+          background-color: #20293A;
+          border-radius: 10px;
+          border: none;
+          display: flex;
+          justify-content: space-around;
+          align-items: center;
+          padding: 7px;
+          color: #E3E8EF;
+          font-size: 0.875rem;
+      }
+
+      #random-quote {
+
+          color: white;
+          border: none;
+          width: 120px;
+      }
+
+      #share {
+          width: 90px;
+      }
+      h1{
+        margin-top:0;
+        font-size: 1.5rem;
+        text-align: center;
+      }
+      #category{
+display:flex;
+justify-content: center;
+align-items: center;
+gap:10px;
+margin-top: 10px;
+margin-bottom: 15px;
+      }
+
+      #category>*{
+        border: solid 2px #AEB0FF;
+        color: #AEB0FF;
+        border-radius: 15px;
+        box-sizing: content-box;
+        padding: 5px ;
+        font-size: 0.625rem;
+        height: 15px;
+        font-weight: 600;
+      }
+      #quote{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1rem;
+      }
+img{
+    height: auto;
+    width: auto;
+}
+@media screen and (max-width: 390px) {
+    main{
+        width: 330px;
+    }
+    
+}
